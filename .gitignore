@@ -1,0 +1,15 @@
+# Secrets et chemins machine (FR-9, NFR-7) — jamais versionnés
+.env
+.env.*
+!.env.example
+
+# Outillage BMAD — code tiers, réinstallable par commande épinglée (voir CLAUDE.md).
+# Seuls nos propres overrides d'équipe sont suivis.
+/_bmad/*
+!/_bmad/custom/
+/_bmad/custom/*
+!/_bmad/custom/config.toml
+/.claude/skills/
+
+# macOS
+.DS_Store
